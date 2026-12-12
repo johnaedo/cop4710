@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 330" width="980" height="330" role="img" aria-labelledby="t d"><title id="t">A non-serializable schedule</title><desc id="d">T1 writes A before T2 reads it, and T2 writes B before T1 reads it, so the precedence graph has a cycle.</desc><rect x="0" y="0" width="980" height="330" fill="#ffffff" rx="10"/>
+<defs><marker id="m374151" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="m374151s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<defs><marker id="mb91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="mb91c1cs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<text x="40" y="70" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">T1</text>
+<text x="40" y="130" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">T2</text>
+<text x="112" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">t1</text>
+<rect x="80" y="50" width="64" height="40" rx="4" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="112.0" y="70.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R(A)</text>
+<text x="186" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">t2</text>
+<rect x="154" y="50" width="64" height="40" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="186.0" y="70.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">W(A)</text>
+<text x="260" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">t3</text>
+<rect x="228" y="110" width="64" height="40" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="260.0" y="130.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R(A)</text>
+<text x="334" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">t4</text>
+<rect x="302" y="110" width="64" height="40" rx="4" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="334.0" y="130.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">W(A)</text>
+<text x="408" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">t5</text>
+<rect x="376" y="110" width="64" height="40" rx="4" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="408.0" y="130.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R(B)</text>
+<text x="482" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">t6</text>
+<rect x="450" y="110" width="64" height="40" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="482.0" y="130.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">W(B)</text>
+<text x="556" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">t7</text>
+<rect x="524" y="50" width="64" height="40" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="556.0" y="70.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R(B)</text>
+<text x="630" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">t8</text>
+<rect x="598" y="50" width="64" height="40" rx="4" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="630.0" y="70.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">W(B)</text>
+<line x1="186" y1="92" x2="260" y2="108" stroke="#b91c1c" stroke-width="2" marker-end="url(#mb91c1c)"/>
+<line x1="482" y1="108" x2="556" y2="92" stroke="#b91c1c" stroke-width="2" marker-end="url(#mb91c1c)"/>
+<text x="360" y="186" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#b91c1c" xml:space="preserve" dominant-baseline="middle">conflicting pairs (same item, ≥ one write, different transactions)</text>
+<circle cx="760" cy="120" r="34" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="760" y="120" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">T1</text>
+<circle cx="900" cy="120" r="34" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="900" y="120" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">T2</text>
+<path d="M 790 102 Q 830 70 870 102" stroke="#374151" stroke-width="2" fill="none" marker-end="url(#m374151)"/>
+<path d="M 870 138 Q 830 170 790 138" stroke="#374151" stroke-width="2" fill="none" marker-end="url(#m374151)"/>
+<text x="830" y="62" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">A</text>
+<text x="830" y="180" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">B</text>
+<text x="40" y="240" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Edge Ti → Tj when an action of Ti conflicts with a later action of Tj.</text>
+<text x="40" y="266" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Cycle T1 → T2 → T1: no serial order explains this schedule, so it is not conflict serializable.</text>
+</svg>

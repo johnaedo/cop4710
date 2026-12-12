@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="t d"><title id="t">Slotted page layout</title><desc id="d">Records grow from the start of the page, the slot directory grows from the end, and free space sits between them.</desc><rect x="0" y="0" width="960" height="330" fill="#ffffff" rx="10"/>
+<defs><marker id="mb45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="mb45309s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
+<rect x="40" y="60" width="880" height="120" rx="4" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="40" y="60" width="120" height="120" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="100.0" y="120.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="18" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R1</text>
+<rect x="160" y="60" width="90" height="120" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="205.0" y="120.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">(free)</text>
+<rect x="250" y="60" width="160" height="120" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="330.0" y="120.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="18" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R3</text>
+<rect x="410" y="60" width="230" height="120" rx="0" fill="#ffffff" stroke="#374151" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="525.0" y="120.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">free space</text>
+<rect x="640" y="60" width="70" height="120" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="675.0" y="112.2" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">slot 3</text>
+<text x="675.0" y="129.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">off 210</text>
+<rect x="710" y="60" width="70" height="120" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="745.0" y="112.2" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">slot 2</text>
+<text x="745.0" y="129.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">empty</text>
+<rect x="780" y="60" width="70" height="120" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="815.0" y="112.2" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">slot 1</text>
+<text x="815.0" y="129.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">off 0</text>
+<rect x="850" y="60" width="70" height="120" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="885.0" y="112.2" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">#slots 3</text>
+<text x="885.0" y="129.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">free→370</text>
+<path d="M 675 180 Q 490 250 330 182" stroke="#b45309" stroke-width="2" fill="none" marker-end="url(#mb45309)"/>
+<path d="M 815 180 Q 440 290 100 182" stroke="#b45309" stroke-width="2" fill="none" marker-end="url(#mb45309)"/>
+<text x="400" y="40" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">records grow →</text>
+<text x="470" y="40" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">← slot directory grows</text>
+<text x="480" y="300" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Record id = (page id, slot #). Records can move inside the page (compaction) without changing their rid.</text>
+</svg>

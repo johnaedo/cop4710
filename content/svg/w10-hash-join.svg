@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" width="980" height="400" role="img" aria-labelledby="t d"><title id="t">Grace hash join</title><desc id="d">Phase 1 hashes R and S into matching partitions with h1. Phase 2 builds an in-memory table on each R partition with h2 and probes it with the matching S partition.</desc><rect x="0" y="0" width="980" height="400" fill="#ffffff" rx="10"/>
+<defs><marker id="m6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="m6d28d9s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker></defs>
+<defs><marker id="m15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="m15803ds" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker></defs>
+<defs><marker id="mb45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="mb45309s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
+<defs><marker id="m374151" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="m374151s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<text x="250" y="24" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Phase 1: partition (h1)</text>
+<text x="760" y="24" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Phase 2: build and probe (h2)</text>
+<rect x="20" y="60" width="90" height="120" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="65.0" y="120.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R</text>
+<rect x="20" y="220" width="90" height="120" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="65.0" y="280.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">S</text>
+<line x1="112" y1="120" x2="180" y2="120" stroke="#374151" stroke-width="2" marker-end="url(#m374151)"/>
+<text x="146.0" y="108.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">h1</text>
+<line x1="112" y1="280" x2="180" y2="280" stroke="#374151" stroke-width="2" marker-end="url(#m374151)"/>
+<text x="146.0" y="268.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">h1</text>
+<rect x="190" y="90" width="84" height="60" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="232.0" y="120.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R1</text>
+<rect x="190" y="250" width="84" height="60" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="232.0" y="280.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">S1</text>
+<rect x="290" y="90" width="84" height="60" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="332.0" y="120.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R2</text>
+<rect x="290" y="250" width="84" height="60" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="332.0" y="280.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">S2</text>
+<rect x="390" y="90" width="84" height="60" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="432.0" y="120.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R3</text>
+<rect x="390" y="250" width="84" height="60" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="432.0" y="280.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">S3</text>
+<text x="335" y="190" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1d4ed8" xml:space="preserve" dominant-baseline="middle">same h1 ⇒ Rᵢ only joins Sᵢ</text>
+<line x1="500" y1="40" x2="500" y2="360" stroke="#d1d5db" stroke-width="1"/>
+<rect x="560" y="60" width="300" height="140" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="710" y="80" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">memory</text>
+<rect x="590" y="100" width="240" height="80" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="710.0" y="131.55" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">hash table on R2</text>
+<text x="710.0" y="149.75" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">built with h2 ≠ h1</text>
+<rect x="520" y="250" width="84" height="60" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="562.0" y="280.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R2</text>
+<rect x="660" y="250" width="84" height="60" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="702.0" y="280.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">S2</text>
+<line x1="562" y1="248" x2="640" y2="184" stroke="#b45309" stroke-width="2" marker-end="url(#mb45309)"/>
+<text x="586" y="212" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">build</text>
+<line x1="702" y1="248" x2="702" y2="184" stroke="#15803d" stroke-width="2" marker-end="url(#m15803d)"/>
+<text x="736.0" y="216.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">probe</text>
+<line x1="862" y1="140" x2="940" y2="140" stroke="#6d28d9" stroke-width="2" marker-end="url(#m6d28d9)"/>
+<text x="901.0" y="128.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">out</text>
+<text x="490" y="382" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Cost ≈ 3(M + N): read and write both in phase 1, read both again in phase 2. Needs B &gt; √M.</text>
+</svg>

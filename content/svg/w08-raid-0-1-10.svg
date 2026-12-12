@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" width="980" height="300" role="img" aria-labelledby="t d"><title id="t">RAID 0, RAID 1, and RAID 10</title><desc id="d">RAID 0 stripes blocks across disks with no redundancy; RAID 1 mirrors; RAID 10 stripes across mirrored pairs.</desc><rect x="0" y="0" width="980" height="300" fill="#ffffff" rx="10"/>
+<text x="20" y="28" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">RAID 0</text>
+<text x="20" y="50" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">striping · capacity N · survives 0</text>
+<rect x="20" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="55.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="55.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 0</text>
+<rect x="28" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="55.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<rect x="28" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="55.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">4</text>
+<rect x="28" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="55.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">7</text>
+<rect x="104" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="139.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="139.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 1</text>
+<rect x="112" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="139.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2</text>
+<rect x="112" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="139.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">5</text>
+<rect x="112" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="139.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">8</text>
+<rect x="188" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="223.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="223.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 2</text>
+<rect x="196" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="223.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3</text>
+<rect x="196" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="223.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">6</text>
+<rect x="196" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="223.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">9</text>
+<text x="300" y="28" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">RAID 1</text>
+<text x="300" y="50" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">mirroring · capacity N/2</text>
+<rect x="300" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="335.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="335.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 0</text>
+<rect x="308" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="335.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<rect x="308" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="335.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2</text>
+<rect x="308" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="335.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3</text>
+<rect x="384" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="419.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="419.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 1</text>
+<rect x="392" y="92" width="54" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="419.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1'</text>
+<rect x="392" y="126" width="54" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="419.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2'</text>
+<rect x="392" y="160" width="54" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="419.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3'</text>
+<text x="520" y="28" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">RAID 10 (1+0)</text>
+<text x="520" y="50" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">stripe over mirrored pairs · capacity N/2</text>
+<rect x="520" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="555.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="555.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 0</text>
+<rect x="528" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="555.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<rect x="528" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="555.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3</text>
+<rect x="528" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="555.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">5</text>
+<rect x="604" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="639.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="639.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 1</text>
+<rect x="612" y="92" width="54" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="639.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1'</text>
+<rect x="612" y="126" width="54" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="639.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3'</text>
+<rect x="612" y="160" width="54" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="639.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">5'</text>
+<rect x="688" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="723.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="723.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 2</text>
+<rect x="696" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="723.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2</text>
+<rect x="696" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="723.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">4</text>
+<rect x="696" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="723.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">6</text>
+<rect x="772" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="807.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="807.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 3</text>
+<rect x="780" y="92" width="54" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="807.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2'</text>
+<rect x="780" y="126" width="54" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="807.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">4'</text>
+<rect x="780" y="160" width="54" height="28" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="807.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">6'</text>
+<path d="M 530 252 L 530 262 L 674 262 L 674 252" stroke="#15803d" stroke-width="2" fill="none"/>
+<path d="M 698 252 L 698 262 L 842 262 L 842 252" stroke="#15803d" stroke-width="2" fill="none"/>
+<text x="602" y="280" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#15803d" xml:space="preserve" dominant-baseline="middle">pair A</text>
+<text x="770" y="280" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#15803d" xml:space="preserve" dominant-baseline="middle">pair B</text>
+<text x="870" y="140" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#15803d" xml:space="preserve" dominant-baseline="middle">green = copy</text>
+</svg>

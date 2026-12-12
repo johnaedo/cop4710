@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" role="img" aria-labelledby="t d"><title id="t">Iterator model</title><desc id="d">Each operator implements open, next, close; the root pulls tuples from its children one at a time.</desc><rect x="0" y="0" width="820" height="360" fill="#ffffff" rx="10"/>
+<defs><marker id="mb91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="mb91c1cs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<rect x="210" y="16" width="180" height="48" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="300.0" y="40.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Project</text>
+<rect x="210" y="116" width="180" height="48" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="300.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">HashJoin</text>
+<rect x="70" y="226" width="180" height="48" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="160.0" y="250.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">SeqScan(R)</text>
+<rect x="350" y="226" width="180" height="48" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="440.0" y="250.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">IndexScan(S)</text>
+<line x1="300" y1="64" x2="300" y2="116" stroke="#374151" stroke-width="2"/>
+<line x1="260" y1="164" x2="190" y2="226" stroke="#374151" stroke-width="2"/>
+<line x1="340" y1="164" x2="410" y2="226" stroke="#374151" stroke-width="2"/>
+<path d="M 340 116 Q 370 90 340 64" stroke="#b91c1c" stroke-width="2" fill="none" marker-end="url(#mb91c1c)" stroke-dasharray="4 3"/>
+<text x="385" y="90" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#b91c1c" xml:space="preserve" dominant-baseline="middle">next()</text>
+<path d="M 210 226 Q 200 190 250 164" stroke="#b91c1c" stroke-width="2" fill="none" marker-end="url(#mb91c1c)" stroke-dasharray="4 3"/>
+<text x="150" y="194" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#b91c1c" xml:space="preserve" dominant-baseline="middle">next()</text>
+<text x="580" y="70" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">open()  set up state,</text>
+<text x="580" y="94" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">        open children</text>
+<text x="580" y="118" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">next()  return one tuple</text>
+<text x="580" y="142" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">        or EOF</text>
+<text x="580" y="166" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">close() release state</text>
+<text x="410" y="330" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">Pipelining: tuples flow up without being written to disk. Sort and hash build are blocking.</text>
+</svg>

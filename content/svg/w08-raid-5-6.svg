@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" width="980" height="300" role="img" aria-labelledby="t d"><title id="t">RAID 5 and RAID 6</title><desc id="d">RAID 5 stores one rotating parity block per stripe; RAID 6 stores two (P and Q) and survives two failed disks.</desc><rect x="0" y="0" width="980" height="300" fill="#ffffff" rx="10"/>
+<text x="20" y="28" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">RAID 5</text>
+<text x="20" y="50" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">rotating parity · capacity N−1 · survives 1</text>
+<rect x="20" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="55.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="55.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 0</text>
+<rect x="28" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="55.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<rect x="28" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="55.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">4</text>
+<rect x="28" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="55.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">7</text>
+<rect x="104" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="139.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="139.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 1</text>
+<rect x="112" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="139.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2</text>
+<rect x="112" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="139.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">5</text>
+<rect x="112" y="160" width="54" height="28" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="139.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">P₃</text>
+<rect x="188" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="223.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="223.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 2</text>
+<rect x="196" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="223.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3</text>
+<rect x="196" y="126" width="54" height="28" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="223.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">P₂</text>
+<rect x="196" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="223.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">8</text>
+<rect x="272" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="307.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="307.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 3</text>
+<rect x="280" y="92" width="54" height="28" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="307.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">P₁</text>
+<rect x="280" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="307.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">6</text>
+<rect x="280" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="307.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">9</text>
+<text x="430" y="28" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">RAID 6</text>
+<text x="430" y="50" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">P + Q parity · capacity N−2 · survives 2</text>
+<rect x="430" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="465.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="465.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 0</text>
+<rect x="438" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="465.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<rect x="438" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="465.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">4</text>
+<rect x="438" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="465.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">7</text>
+<rect x="514" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="549.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="549.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 1</text>
+<rect x="522" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="549.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2</text>
+<rect x="522" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="549.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">5</text>
+<rect x="522" y="160" width="54" height="28" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="549.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">P₃</text>
+<rect x="598" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="633.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="633.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 2</text>
+<rect x="606" y="92" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="633.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3</text>
+<rect x="606" y="126" width="54" height="28" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="633.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">P₂</text>
+<rect x="606" y="160" width="54" height="28" rx="3" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="633.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Q₃</text>
+<rect x="682" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="717.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="717.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 3</text>
+<rect x="690" y="92" width="54" height="28" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="717.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">P₁</text>
+<rect x="690" y="126" width="54" height="28" rx="3" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="717.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Q₂</text>
+<rect x="690" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="717.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">8</text>
+<rect x="766" y="76" width="70" height="142" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<ellipse cx="801.0" cy="76" rx="35.0" ry="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="801.0" y="234" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">disk 4</text>
+<rect x="774" y="92" width="54" height="28" rx="3" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="801.0" y="106.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Q₁</text>
+<rect x="774" y="126" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="801.0" y="140.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">6</text>
+<rect x="774" y="160" width="54" height="28" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="801.0" y="174.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">9</text>
+<text x="20" y="280" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">P₁ = 1 ⊕ 2 ⊕ 3 (XOR). Lose any one disk: XOR the survivors to rebuild it. Small write = read old data + old parity, write both (4 I/Os).</text>
+</svg>

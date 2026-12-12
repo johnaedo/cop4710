@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" width="980" height="400" role="img" aria-labelledby="t d"><title id="t">GROUP BY and aggregation</title><desc id="d">Students are partitioned by major; each group collapses to one output row with COUNT and AVG.</desc><rect x="0" y="0" width="980" height="400" fill="#ffffff" rx="10"/>
+<defs><marker id="m374151" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="m374151s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<text x="30" y="44" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">student (8 rows)</text>
+<rect x="30" y="60" width="240" height="32" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="75.0" y="76.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">name</text>
+<text x="160.0" y="76.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">major</text>
+<text x="235.0" y="76.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">gpa</text>
+<rect x="30" y="92" width="240" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<text x="75.0" y="108.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Ana</text>
+<text x="160.0" y="108.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">CS</text>
+<text x="235.0" y="108.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3.60</text>
+<rect x="30" y="124" width="240" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<text x="75.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Ben</text>
+<text x="160.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">CS</text>
+<text x="235.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3.10</text>
+<rect x="30" y="156" width="240" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<text x="75.0" y="172.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Dana</text>
+<text x="160.0" y="172.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">CS</text>
+<text x="235.0" y="172.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2.70</text>
+<rect x="30" y="188" width="240" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<text x="75.0" y="204.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Fatima</text>
+<text x="160.0" y="204.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">CS</text>
+<text x="235.0" y="204.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3.80</text>
+<rect x="30" y="220" width="240" height="32" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1"/>
+<text x="75.0" y="236.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Gus</text>
+<text x="160.0" y="236.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">HIST</text>
+<text x="235.0" y="236.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2.90</text>
+<rect x="30" y="252" width="240" height="32" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<text x="75.0" y="268.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Chen</text>
+<text x="160.0" y="268.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">MATH</text>
+<text x="235.0" y="268.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3.90</text>
+<rect x="30" y="284" width="240" height="32" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="1"/>
+<text x="75.0" y="300.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Eli</text>
+<text x="160.0" y="300.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">PHYS</text>
+<text x="235.0" y="300.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3.30</text>
+<rect x="30" y="316" width="240" height="32" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+<text x="75.0" y="332.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Hana</text>
+<text x="160.0" y="332.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#9ca3af" font-style="italic" xml:space="preserve" dominant-baseline="middle">NULL</text>
+<text x="235.0" y="332.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#9ca3af" font-style="italic" xml:space="preserve" dominant-baseline="middle">NULL</text>
+<line x1="120" y1="60" x2="120" y2="348" stroke="#9ca3af" stroke-width="1"/>
+<line x1="200" y1="60" x2="200" y2="348" stroke="#9ca3af" stroke-width="1"/>
+<line x1="290" y1="200" x2="400" y2="200" stroke="#374151" stroke-width="3" marker-end="url(#m374151)"/>
+<text x="345.0" y="184.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">GROUP BY major</text>
+<text x="420" y="76" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">result (5 rows)</text>
+<rect x="420" y="92" width="290" height="32" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="465.0" y="108.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">major</text>
+<text x="560.0" y="108.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">COUNT(*)</text>
+<text x="660.0" y="108.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">AVG(gpa)</text>
+<rect x="420" y="124" width="290" height="32" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<text x="465.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">CS</text>
+<text x="560.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">4</text>
+<text x="660.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3.30</text>
+<rect x="420" y="156" width="290" height="32" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1"/>
+<text x="465.0" y="172.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">HIST</text>
+<text x="560.0" y="172.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<text x="660.0" y="172.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2.90</text>
+<rect x="420" y="188" width="290" height="32" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<text x="465.0" y="204.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">MATH</text>
+<text x="560.0" y="204.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<text x="660.0" y="204.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3.90</text>
+<rect x="420" y="220" width="290" height="32" rx="0" fill="#ede9fe" stroke="#6d28d9" stroke-width="1"/>
+<text x="465.0" y="236.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">PHYS</text>
+<text x="560.0" y="236.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<text x="660.0" y="236.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3.30</text>
+<rect x="420" y="252" width="290" height="32" rx="0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+<text x="465.0" y="268.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#9ca3af" font-style="italic" xml:space="preserve" dominant-baseline="middle">NULL</text>
+<text x="560.0" y="268.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<text x="660.0" y="268.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#9ca3af" font-style="italic" xml:space="preserve" dominant-baseline="middle">NULL</text>
+<line x1="510" y1="92" x2="510" y2="284" stroke="#9ca3af" stroke-width="1"/>
+<line x1="610" y1="92" x2="610" y2="284" stroke="#9ca3af" stroke-width="1"/>
+<text x="740" y="110" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">One output row per group.</text>
+<text x="740" y="131" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle"></text>
+<text x="740" y="152" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">NULL majors form their</text>
+<text x="740" y="173" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">own group.</text>
+<text x="740" y="194" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle"></text>
+<text x="740" y="215" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">AVG skips NULLs; an all-NULL</text>
+<text x="740" y="236" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">group averages to NULL.</text>
+<text x="740" y="257" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle"></text>
+<text x="740" y="278" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">COUNT(gpa) would give 0</text>
+<text x="740" y="299" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">for that group.</text>
+</svg>

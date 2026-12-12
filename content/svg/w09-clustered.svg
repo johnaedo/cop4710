@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 380" width="980" height="380" role="img" aria-labelledby="t d"><title id="t">Clustered versus unclustered index</title><desc id="d">In a clustered index, data pages are stored in key order so a range scan touches few pages; in an unclustered index, matching entries point all over the file.</desc><rect x="0" y="0" width="980" height="380" fill="#ffffff" rx="10"/>
+<defs><marker id="mb91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="mb91c1cs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker></defs>
+<defs><marker id="m15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="m15803ds" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker></defs>
+<text x="245" y="20" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Clustered</text>
+<text x="245" y="44" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">index leaf entries (sorted)</text>
+<rect x="30" y="56" width="430" height="46" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="40" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="70.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">12</text>
+<rect x="110" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="140.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">15</text>
+<rect x="180" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="210.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">21</text>
+<rect x="250" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="280.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">24</text>
+<rect x="320" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="350.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">30</text>
+<rect x="390" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="420.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">33</text>
+<rect x="30.0" y="230" width="131.33333333333334" height="90" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="95.66666666666667" y="336" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">data page 0</text>
+<rect x="173.33333333333334" y="230" width="131.33333333333334" height="90" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="239.0" y="336" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">data page 1</text>
+<rect x="316.6666666666667" y="230" width="131.33333333333334" height="90" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="382.33333333333337" y="336" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">data page 2</text>
+<line x1="70" y1="98" x2="50.0" y2="244" stroke="#15803d" stroke-width="1.5" marker-end="url(#m15803d)"/>
+<rect x="36.0" y="248" width="28" height="20" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<line x1="140" y1="98" x2="141.33333333333334" y2="244" stroke="#15803d" stroke-width="1.5" marker-end="url(#m15803d)"/>
+<rect x="127.33333333333334" y="248" width="28" height="20" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<line x1="210" y1="98" x2="193.33333333333334" y2="244" stroke="#15803d" stroke-width="1.5" marker-end="url(#m15803d)"/>
+<rect x="179.33333333333334" y="248" width="28" height="20" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<line x1="280" y1="98" x2="284.6666666666667" y2="244" stroke="#15803d" stroke-width="1.5" marker-end="url(#m15803d)"/>
+<rect x="270.6666666666667" y="248" width="28" height="20" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<line x1="350" y1="98" x2="336.6666666666667" y2="244" stroke="#15803d" stroke-width="1.5" marker-end="url(#m15803d)"/>
+<rect x="322.6666666666667" y="248" width="28" height="20" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<line x1="420" y1="98" x2="428.0" y2="244" stroke="#15803d" stroke-width="1.5" marker-end="url(#m15803d)"/>
+<rect x="414.0" y="248" width="28" height="20" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<text x="735" y="20" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Unclustered</text>
+<text x="735" y="44" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">index leaf entries (sorted)</text>
+<rect x="520" y="56" width="430" height="46" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="530" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="560.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">12</text>
+<rect x="600" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="630.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">15</text>
+<rect x="670" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="700.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">21</text>
+<rect x="740" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="770.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">24</text>
+<rect x="810" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="840.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">30</text>
+<rect x="880" y="62" width="60" height="34" rx="3" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="910.0" y="79.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">33</text>
+<rect x="520.0" y="230" width="95.5" height="90" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="567.75" y="336" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">data page 0</text>
+<rect x="627.5" y="230" width="95.5" height="90" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="675.25" y="336" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">data page 1</text>
+<rect x="735.0" y="230" width="95.5" height="90" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="782.75" y="336" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">data page 2</text>
+<rect x="842.5" y="230" width="95.5" height="90" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="890.25" y="336" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">data page 3</text>
+<line x1="560" y1="98" x2="755.0" y2="244" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#mb91c1c)"/>
+<rect x="741.0" y="248" width="28" height="20" rx="3" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+<line x1="630" y1="98" x2="595.5" y2="244" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#mb91c1c)"/>
+<rect x="581.5" y="248" width="28" height="20" rx="3" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+<line x1="700" y1="98" x2="862.5" y2="244" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#mb91c1c)"/>
+<rect x="848.5" y="248" width="28" height="20" rx="3" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+<line x1="770" y1="98" x2="703.0" y2="244" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#mb91c1c)"/>
+<rect x="689.0" y="248" width="28" height="20" rx="3" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+<line x1="840" y1="98" x2="862.5" y2="244" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#mb91c1c)"/>
+<rect x="848.5" y="248" width="28" height="20" rx="3" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+<line x1="910" y1="98" x2="595.5" y2="244" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#mb91c1c)"/>
+<rect x="581.5" y="248" width="28" height="20" rx="3" fill="#fee2e2" stroke="#b91c1c" stroke-width="1"/>
+<text x="245" y="366" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#15803d" xml:space="preserve" dominant-baseline="middle">range 12–33 → 3 page reads</text>
+<text x="735" y="366" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#b91c1c" xml:space="preserve" dominant-baseline="middle">range 12–33 → up to 6 page reads</text>
+</svg>

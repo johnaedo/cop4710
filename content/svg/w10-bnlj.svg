@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360" role="img" aria-labelledby="t d"><title id="t">Block nested loops join</title><desc id="d">Memory holds B−2 pages of the outer relation, one input page of the inner relation, and one output page.</desc><rect x="0" y="0" width="980" height="360" fill="#ffffff" rx="10"/>
+<defs><marker id="m6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker><marker id="m6d28d9s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker></defs>
+<defs><marker id="m15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="m15803ds" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker></defs>
+<defs><marker id="mb45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="mb45309s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
+<rect x="290" y="30" width="400" height="190" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="490" y="52" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Memory: B buffer pages</text>
+<rect x="310" y="74" width="58" height="60" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="339.0" y="104.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R</text>
+<rect x="376" y="74" width="58" height="60" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="405.0" y="104.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R</text>
+<rect x="442" y="74" width="58" height="60" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="471.0" y="104.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R</text>
+<rect x="508" y="74" width="58" height="60" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="537.0" y="104.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R</text>
+<text x="442" y="150" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">block of B−2 outer pages</text>
+<text x="442" y="168" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">(hash table on join key)</text>
+<rect x="590" y="74" width="76" height="60" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="628.0" y="96.2" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">S</text>
+<text x="628.0" y="113.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">input</text>
+<rect x="590" y="146" width="76" height="60" rx="3" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="628.0" y="176.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">out</text>
+<rect x="20" y="40" width="160" height="210" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="100" y="60" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">R (outer)</text>
+<rect x="40" y="76" width="120" height="26" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1"/>
+<rect x="40" y="108" width="120" height="26" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1"/>
+<rect x="40" y="140" width="120" height="26" rx="3" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<rect x="40" y="172" width="120" height="26" rx="3" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<rect x="40" y="204" width="120" height="26" rx="3" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<line x1="182" y1="104" x2="306" y2="104" stroke="#b45309" stroke-width="2" marker-end="url(#mb45309)"/>
+<text x="244.0" y="92.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">load block</text>
+<rect x="800" y="40" width="160" height="210" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="880" y="60" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">S (inner)</text>
+<rect x="820" y="76" width="120" height="26" rx="3" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<rect x="820" y="108" width="120" height="26" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="820" y="140" width="120" height="26" rx="3" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<rect x="820" y="172" width="120" height="26" rx="3" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<rect x="820" y="204" width="120" height="26" rx="3" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<line x1="798" y1="104" x2="668" y2="104" stroke="#15803d" stroke-width="2" marker-end="url(#m15803d)"/>
+<text x="745" y="124" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">scan S</text>
+<text x="745" y="142" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">per block</text>
+<line x1="628" y1="208" x2="628" y2="268" stroke="#6d28d9" stroke-width="2" marker-end="url(#m6d28d9)"/>
+<text x="664.0" y="238.0" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">results</text>
+<text x="490" y="296" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="19" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">Cost = M + ⌈M / (B−2)⌉ × N</text>
+<text x="490" y="326" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">M = pages of R, N = pages of S. Put the smaller relation on the outside.</text>
+</svg>

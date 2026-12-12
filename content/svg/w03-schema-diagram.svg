@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" width="1000" height="610" role="img" aria-labelledby="t d"><title id="t">University database schema</title><desc id="d">Seven tables with foreign keys: student, enrollment, section, department, instructor, course, prereq.</desc><rect x="0" y="0" width="1000" height="610" fill="#ffffff" rx="10"/>
+<defs><marker id="mb45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="mb45309s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker></defs>
+<rect x="30" y="30" width="240" height="164" rx="6" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="30" y="30" width="240" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="30" y="50" width="240" height="14" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0"/>
+<line x1="30" y1="64" x2="270" y2="64" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="150.0" y="47" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">student</text>
+<text x="44" y="77" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">student_id</text>
+<line x1="44.0" y1="85.2" x2="134.0" y2="85.2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="258" y="77" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1d4ed8" xml:space="preserve" dominant-baseline="middle">PK</text>
+<text x="44" y="103" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">name</text>
+<text x="44" y="129" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">major</text>
+<text x="258" y="129" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#b45309" xml:space="preserve" dominant-baseline="middle">FK</text>
+<text x="44" y="155" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">year</text>
+<text x="44" y="181" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">gpa</text>
+<rect x="380" y="30" width="240" height="112" rx="6" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="380" y="30" width="240" height="34" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<rect x="380" y="50" width="240" height="14" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="0"/>
+<line x1="380" y1="64" x2="620" y2="64" stroke="#15803d" stroke-width="1.5"/>
+<text x="500.0" y="47" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">enrollment</text>
+<text x="394" y="77" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">student_id</text>
+<line x1="394.0" y1="85.2" x2="484.0" y2="85.2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="608" y="77" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#b45309" xml:space="preserve" dominant-baseline="middle">PK FK</text>
+<text x="394" y="103" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">section_id</text>
+<line x1="394.0" y1="111.2" x2="484.0" y2="111.2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="608" y="103" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#b45309" xml:space="preserve" dominant-baseline="middle">PK FK</text>
+<text x="394" y="129" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">grade</text>
+<rect x="730" y="30" width="240" height="190" rx="6" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="730" y="30" width="240" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="730" y="50" width="240" height="14" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0"/>
+<line x1="730" y1="64" x2="970" y2="64" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="850.0" y="47" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">section</text>
+<text x="744" y="77" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">section_id</text>
+<line x1="744.0" y1="85.2" x2="834.0" y2="85.2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="958" y="77" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1d4ed8" xml:space="preserve" dominant-baseline="middle">PK</text>
+<text x="744" y="103" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">course_id</text>
+<text x="958" y="103" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#b45309" xml:space="preserve" dominant-baseline="middle">FK</text>
+<text x="744" y="129" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">term</text>
+<text x="744" y="155" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">instr_id</text>
+<text x="958" y="155" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#b45309" xml:space="preserve" dominant-baseline="middle">FK</text>
+<text x="744" y="181" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">room</text>
+<text x="744" y="207" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">capacity</text>
+<rect x="30" y="340" width="240" height="112" rx="6" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="30" y="340" width="240" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="30" y="360" width="240" height="14" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0"/>
+<line x1="30" y1="374" x2="270" y2="374" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="150.0" y="357" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">department</text>
+<text x="44" y="387" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">dept_id</text>
+<line x1="44.0" y1="395.2" x2="107.0" y2="395.2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="258" y="387" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1d4ed8" xml:space="preserve" dominant-baseline="middle">PK</text>
+<text x="44" y="413" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">name</text>
+<text x="44" y="439" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">building</text>
+<rect x="380" y="340" width="240" height="138" rx="6" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="380" y="340" width="240" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="380" y="360" width="240" height="14" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0"/>
+<line x1="380" y1="374" x2="620" y2="374" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="500.0" y="357" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">instructor</text>
+<text x="394" y="387" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">instr_id</text>
+<line x1="394.0" y1="395.2" x2="466.0" y2="395.2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="608" y="387" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1d4ed8" xml:space="preserve" dominant-baseline="middle">PK</text>
+<text x="394" y="413" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">name</text>
+<text x="394" y="439" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">dept_id</text>
+<text x="608" y="439" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#b45309" xml:space="preserve" dominant-baseline="middle">FK</text>
+<text x="394" y="465" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">salary</text>
+<rect x="730" y="340" width="240" height="138" rx="6" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="730" y="340" width="240" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="730" y="360" width="240" height="14" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="0"/>
+<line x1="730" y1="374" x2="970" y2="374" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="850.0" y="357" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">course</text>
+<text x="744" y="387" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">course_id</text>
+<line x1="744.0" y1="395.2" x2="825.0" y2="395.2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="958" y="387" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1d4ed8" xml:space="preserve" dominant-baseline="middle">PK</text>
+<text x="744" y="413" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">title</text>
+<text x="744" y="439" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">dept_id</text>
+<text x="958" y="439" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#b45309" xml:space="preserve" dominant-baseline="middle">FK</text>
+<text x="744" y="465" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">credits</text>
+<rect x="730" y="505" width="240" height="86" rx="6" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="730" y="505" width="240" height="34" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<rect x="730" y="525" width="240" height="14" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="0"/>
+<line x1="730" y1="539" x2="970" y2="539" stroke="#15803d" stroke-width="1.5"/>
+<text x="850.0" y="522" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="17" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">prereq</text>
+<text x="744" y="552" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">course_id</text>
+<line x1="744.0" y1="560.2" x2="825.0" y2="560.2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="958" y="552" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#b45309" xml:space="preserve" dominant-baseline="middle">PK FK</text>
+<text x="744" y="578" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="15" text-anchor="start" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">prereq_id</text>
+<line x1="744.0" y1="586.2" x2="825.0" y2="586.2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="958" y="578" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#b45309" xml:space="preserve" dominant-baseline="middle">PK FK</text>
+<line x1="380" y1="77" x2="272" y2="77" stroke="#b45309" stroke-width="2" marker-end="url(#mb45309)"/>
+<path d="M 620 103 L 680 103 L 680 77 L 728 77" stroke="#b45309" stroke-width="2" fill="none" marker-end="url(#mb45309)"/>
+<line x1="150" y1="194" x2="150" y2="338" stroke="#b45309" stroke-width="2" marker-end="url(#mb45309)"/>
+<path d="M 970 103 L 990 103 L 990 387 L 972 387" stroke="#b45309" stroke-width="2" fill="none" marker-end="url(#mb45309)"/>
+<path d="M 730 155 L 700 155 L 700 387 L 622 387" stroke="#b45309" stroke-width="2" fill="none" marker-end="url(#mb45309)"/>
+<path d="M 380 439 L 325 439 L 325 387 L 272 387" stroke="#b45309" stroke-width="2" fill="none" marker-end="url(#mb45309)"/>
+<path d="M 730 439 L 712 439 L 712 588 L 150 588 L 150 454" stroke="#b45309" stroke-width="2" fill="none" marker-end="url(#mb45309)"/>
+<line x1="800" y1="505" x2="800" y2="480" stroke="#b45309" stroke-width="2" marker-end="url(#mb45309)"/>
+<line x1="900" y1="505" x2="900" y2="480" stroke="#b45309" stroke-width="2" marker-end="url(#mb45309)"/>
+<text x="380" y="520" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">arrows: foreign key → referenced primary key</text>
+<text x="380" y="544" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">green tables: keys built from foreign keys</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="t d"><title id="t">Selection, projection, and join</title><desc id="d">Selection keeps rows, projection keeps columns, join pairs rows whose values match.</desc><rect x="0" y="0" width="960" height="330" fill="#ffffff" rx="10"/>
+<text x="150" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">σ  selection</text>
+<rect x="50" y="60" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="100" y="60" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="150" y="60" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="200" y="60" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="50" y="90" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="100" y="90" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="150" y="90" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="200" y="90" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="50" y="120" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="100" y="120" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="150" y="120" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="200" y="120" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="50" y="150" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="100" y="150" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="150" y="150" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="200" y="150" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="50" y="180" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="100" y="180" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="150" y="180" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="200" y="180" width="50" height="30" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="50" y="210" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="100" y="210" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="150" y="210" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="200" y="210" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<text x="150" y="260" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">keeps rows that satisfy</text>
+<text x="150" y="280" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">a condition</text>
+<text x="470" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">π  projection</text>
+<rect x="370" y="60" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="420" y="60" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="470" y="60" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="520" y="60" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="370" y="90" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="420" y="90" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="470" y="90" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="520" y="90" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="370" y="120" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="420" y="120" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="470" y="120" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="520" y="120" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="370" y="150" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="420" y="150" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="470" y="150" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="520" y="150" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="370" y="180" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="420" y="180" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="470" y="180" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="520" y="180" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="370" y="210" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="420" y="210" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<rect x="470" y="210" width="50" height="30" rx="0" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+<rect x="520" y="210" width="50" height="30" rx="0" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<text x="470" y="260" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">keeps listed columns</text>
+<text x="470" y="280" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">(set semantics: duplicates removed)</text>
+<text x="790" y="30" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">⋈  join</text>
+<rect x="680" y="70" width="80" height="28" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="700.0" y="84.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">A</text>
+<text x="740.0" y="84.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">B</text>
+<rect x="680" y="98" width="80" height="28" rx="0" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<text x="700.0" y="112.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">1</text>
+<text x="740.0" y="112.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">a</text>
+<rect x="680" y="126" width="80" height="28" rx="0" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<text x="700.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">2</text>
+<text x="740.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">b</text>
+<rect x="680" y="154" width="80" height="28" rx="0" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<text x="700.0" y="168.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">3</text>
+<text x="740.0" y="168.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">c</text>
+<line x1="720" y1="70" x2="720" y2="182" stroke="#9ca3af" stroke-width="1"/>
+<rect x="840" y="70" width="80" height="28" rx="0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="860.0" y="84.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">B</text>
+<text x="900.0" y="84.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">C</text>
+<rect x="840" y="98" width="80" height="28" rx="0" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<text x="860.0" y="112.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">a</text>
+<text x="900.0" y="112.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">x</text>
+<rect x="840" y="126" width="80" height="28" rx="0" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<text x="860.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">c</text>
+<text x="900.0" y="140.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">y</text>
+<rect x="840" y="154" width="80" height="28" rx="0" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<text x="860.0" y="168.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">c</text>
+<text x="900.0" y="168.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">z</text>
+<rect x="840" y="182" width="80" height="28" rx="0" fill="#ffffff" stroke="#374151" stroke-width="1"/>
+<text x="860.0" y="196.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">d</text>
+<text x="900.0" y="196.0" font-family="'Source Code Pro', Menlo, Consolas, monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937" xml:space="preserve" dominant-baseline="middle">w</text>
+<line x1="880" y1="70" x2="880" y2="210" stroke="#9ca3af" stroke-width="1"/>
+<line x1="760" y1="112" x2="840" y2="112" stroke="#b45309" stroke-width="2"/>
+<line x1="760" y1="168" x2="840" y2="140" stroke="#b45309" stroke-width="2"/>
+<line x1="760" y1="168" x2="840" y2="168" stroke="#b45309" stroke-width="2"/>
+<text x="790" y="238" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">R ⋈ S pairs rows with</text>
+<text x="790" y="258" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">equal B: 3 result rows</text>
+<text x="790" y="280" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#6b7280" xml:space="preserve" dominant-baseline="middle">(R × S would give 12)</text>
+</svg>
