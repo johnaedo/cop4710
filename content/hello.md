@@ -1,6 +1,6 @@
 # Welcome!
 
-## Hello
+## Hello!
 I think that as a general point of order I should clarify that this content is purely experimental and not intended to diagnose or treat any medical condition, control or otherwise affect machinerly in the employ of national security, provide legal or financial advise, or instruct in the methods, procedures, or manner of interacting with small felines.  For topical use only; do not ingest orally.
 
 Please see your doctor if you experience any of the following symptoms while using this product:
