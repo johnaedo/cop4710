@@ -1,3 +1,8 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+$ucf-gold: #ffc904;
+
+.page-title {
+    color: #{ucf-gold};
+}
