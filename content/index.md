@@ -7,6 +7,7 @@ created: 2026-12-12
 description:
 tags:
   - "clippings"
+theme: "theme/cop4710.css"
 ---
 Choose a week:
 
