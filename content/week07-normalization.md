@@ -11,7 +11,7 @@ University of Central Florida, Department of Computer Science
 
 - Watt and Eng, *Database Design – 2nd Edition* (BCcampus, CC BY 4.0), Ch. 11 Functional Dependencies; Ch. 12 Normalization
 - UC Berkeley CS 186 Course Notes, DB Design note, section 3: FDs and Normalization
-- Instructor notes: 3NF synthesis
+- Course handout: *Minimal Covers and 3NF Synthesis* (`handouts/week07-3nf-synthesis.md`)
 
 ---
 
@@ -356,5 +356,6 @@ Format: short answers, an ER design, algebra and SQL to write, one normalization
 ## Before next class
 
 - Read CS 186 Notes 3 (Disks and Files) and 5 (Buffer Management)
-- Read the instructor RAID handout
-- **HW3** and **Project M2** due this week; **midterm** this week
+- Read the RAID handout (`handouts/week08-raid.md`)
+- **HW4** and **Project M2** due this week; **midterm** this week
+- **HW5** (normalization) assigned, due next week

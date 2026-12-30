@@ -11,7 +11,7 @@ University of Central Florida, Department of Computer Science
 
 - UC Berkeley CS 186 Course Notes, Note 3: Disks and Files
 - UC Berkeley CS 186 Course Notes, Note 5: Buffer Management
-- Instructor handout: RAID
+- Course handout: *RAID: Redundant Arrays of Independent Disks* (`handouts/week08-raid.md`)
 
 ---
 
@@ -332,4 +332,5 @@ Note: (1) 500 pages. (2) Usually 1, at most 2. (3) No: 500 > 400, so LRU floods 
 ## Before next class
 
 - Read CS 186 Note 4 (B+ Trees) and the PostgreSQL docs, Indexes chapter
+- **HW5** due this week; **HW6** (storage, indexing, evaluation) assigned, due week 10
 - **Project M3** (application queries) due next week

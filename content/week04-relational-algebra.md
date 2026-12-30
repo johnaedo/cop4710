@@ -262,4 +262,4 @@ Note: (1) π_title(course) − π_title(course ⋈_{course_id} prereq). (2) inte
 ## Before next class
 
 - Read Watt Ch. 16 and CS 186 Note 1 (SQL Part I)
-- Have the sample database loaded: Lab 5 runs on it
+- Have the sample database loaded: HW3 runs on it

@@ -333,7 +333,7 @@ In EXPLAIN, `cost=startup..total`.
 
 ---
 
-## HW4
+## HW6
 
 Storage, indexing, and evaluation problems:
 
@@ -357,4 +357,4 @@ Storage, indexing, and evaluation problems:
 ## Before next class
 
 - Read CS 186 Note 10 (Query Optimization) and the PostgreSQL docs, "Using EXPLAIN"
-- **HW4** due this week
+- **HW6** due this week

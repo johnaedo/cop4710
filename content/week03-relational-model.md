@@ -299,7 +299,9 @@ VALUES ('COP4710', 'Database Systems', 'CS', 3);
 
 ---
 
-## Lab 3
+## Practice: your project schema
+
+Not graded on its own: this is the first draft of Project M2. Check it any time with `docker compose run --rm grader m2 project/team/m2/`.
 
 Implement your project's ER diagram as tables:
 
@@ -322,4 +324,4 @@ Implement your project's ER diagram as tables:
 ## Before next class
 
 - Read CS 186 Note 6 (Relational Algebra)
-- **HW1** and **Project M1** due this week
+- **HW2** and **Project M1** due this week

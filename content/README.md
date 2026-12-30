@@ -1,8 +1,8 @@
-# COP 4710 Database Systems: Lecture Decks
+# COP 4710 Database Systems: lecture decks
 
 Fourteen weekly reveal.js decks written in Markdown, one per week of the course plan. Each deck opens with a title slide naming Dr. John Aedo, the University of Central Florida Department of Computer Science, and that week's readings.
 
-Readings come from two free sources:
+Readings come from two free sources, plus the course handouts in `../handouts/`:
 
 - Adrienne Watt and Nelson Eng, *Database Design – 2nd Edition* (BCcampus, CC BY 4.0), <https://opentextbc.ca/dbdesign01/>
 - UC Berkeley CS 186 course notes, <https://cs186berkeley.net/notes/>
@@ -14,7 +14,6 @@ index.html                 loader: lists the decks, or opens one with ?deck=
 theme/cop4710.css          styling layered on the reveal.js "white" theme
 week01-introduction.md     ... week14-review.md
 svg/                       40 diagrams referenced by the decks
-sample-db/university.sql   the running example database (7 tables)
 tools/                     Python that generates every SVG in svg/
 ```
 
@@ -57,22 +56,10 @@ python tools/make_diagrams.py
 
 ## Sample database and verified examples
 
-`sample-db/university.sql` creates and fills `department`, `instructor`, `student`, `course`, `prereq`, `section`, and `enrollment`:
+The running example lives in `../sample-db/university.sql`; `docker compose up -d` from the course folder loads it automatically.
 
-```bash
-createdb cop4710
-psql -d cop4710 -f sample-db/university.sql
-```
+Every SQL example and result table in the decks was run against PostgreSQL with that file. That includes the trigger, the recursive CTE, the window functions, and the `NOT IN` / `NULL` trap. The `EXPLAIN` output in weeks 9–11 is real PostgreSQL 18 output from million-row tables generated the same way as in the HW7 setup scripts. Exact costs and timings vary by machine and version.
 
-Every SQL example and result table in the decks was run against PostgreSQL 18 with this file. That includes the trigger, the recursive CTE, the window functions, and the `NOT IN` / `NULL` trap. The `EXPLAIN` output in weeks 9–11 is real PostgreSQL 18 output from the `big_enroll` and `big_student` tables built in the Lab 9 slides. Older PostgreSQL versions print slightly different detail lines.
+## Related materials
 
-## Still to supply
-
-The decks refer to a few materials that are not in this folder:
-
-- The Docker Compose file for PostgreSQL and MongoDB (Lab 1)
-- Instructor handouts: RAID (week 8), hash indexes (week 9), triggers and window functions (week 6), 3NF synthesis (week 7), NoSQL models (week 13). The slides cover each topic; the handouts would be the reading.
-- The MongoDB export script for Lab 13
-- Homework, lab, and project milestone specifications
-
-The CS 186 notes are free to read, but no explicit open license was found for them.
+Homework, autograders, handouts, and the Docker environment are in the course folder one level up; see `../README.md`. The CS 186 notes are free to read, but no explicit open license was found for them.

@@ -245,5 +245,6 @@ Note: Copy is weak (ISBN + copy_no). Authors are multivalued or a separate entit
 ## Before next class
 
 - Read Watt Ch. 7, 9, 15 and Appendix A
-- **HW1 (ER design)** due next week
+- **HW1** (setup) due this week
+- **HW2** (ER design) assigned, due next week
 - **Project M1:** requirements and ER diagram, due week 3

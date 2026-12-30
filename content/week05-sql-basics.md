@@ -355,9 +355,9 @@ DELETE FROM enrollment WHERE grade IS NULL AND section_id = 1004;
 
 ---
 
-## Lab 5
+## HW3: SQL fundamentals
 
-Graded query set on the sample database (autograded by comparing result sets):
+Assigned this week, due next week. Load `sample-db/lab-extras.sql` first: it adds the edge cases. Autograded by comparing result sets, on your data and on a hidden dataset:
 
 1. Students with no declared major
 2. Each department and its number of courses, including departments with none
@@ -379,4 +379,4 @@ Graded query set on the sample database (autograded by comparing result sets):
 ## Before next class
 
 - Read CS 186 Note 2 (SQL Part II) and Watt Appendix C
-- Finish Lab 5
+- Work on **HW3** (due next week)

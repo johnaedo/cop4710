@@ -10,7 +10,7 @@ University of Central Florida, Department of Computer Science
 **Readings**
 
 - UC Berkeley CS 186 Course Notes, Note 4: B+ Trees
-- Instructor notes: hash indexes (static, extendible, linear)
+- Course handout: *Hash Indexes: Static, Extendible, and Linear Hashing* (`handouts/week09-hash-indexes.md`)
 - PostgreSQL documentation, Ch. 11 Indexes
 
 ---
@@ -22,7 +22,7 @@ University of Central Florida, Department of Computer Science
 3. B+ trees: search, insert, delete, bulk load
 4. Hash indexes: static, extendible, linear
 5. Composite and covering indexes
-6. Indexes in PostgreSQL: Lab 9
+6. Indexes in PostgreSQL: HW7
 
 ---
 
@@ -288,7 +288,7 @@ Index:
 
 ---
 
-## Lab 9: build the table
+## HW7: build the table
 
 ```sql
 SELECT setseed(0.42);
@@ -305,7 +305,7 @@ SELECT pg_size_pretty(pg_relation_size('big_enroll'));   -- 43 MB
 
 ---
 
-## Lab 9: before the index
+## HW7: before the index
 
 ```sql
 EXPLAIN ANALYZE SELECT * FROM big_enroll WHERE student_id = 42;
@@ -324,7 +324,7 @@ Execution Time: 111.356 ms
 
 ---
 
-## Lab 9: after the index
+## HW7: after the index
 
 ```sql
 CREATE INDEX big_enroll_student_idx ON big_enroll (student_id);
@@ -347,7 +347,7 @@ Note: Output is from PostgreSQL 18; older versions print slightly different deta
 
 ---
 
-## Lab 9: what to submit
+## HW7 Part 1: what to submit
 
 1. `EXPLAIN ANALYZE` for an equality query, before and after an index
 2. A range query on `student_id` at three widths. When does PostgreSQL stop using the index?
@@ -371,3 +371,4 @@ Note: Output is from PostgreSQL 18; older versions print slightly different deta
 
 - Read CS 186 Notes 7, 8, 9 (Hashing, Sorting, Iterators and Joins)
 - **Project M3** (application queries) due this week
+- **HW7** assigned: start Part 1 now; Part 2 follows week 11. Due week 12.

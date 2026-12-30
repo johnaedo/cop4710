@@ -9,7 +9,7 @@ University of Central Florida, Department of Computer Science
 
 **Readings**
 
-- Instructor handout: key-value, document, wide-column, and graph data models
+- Course handout: *NoSQL Data Models and Distributed Data* (`handouts/week13-nosql-models.md`)
 - MongoDB documentation: Data Modeling; Aggregation Pipeline
 - Review: Watt and Eng, *Database Design – 2nd Edition* (BCcampus, CC BY 4.0), Ch. 4 Types of Data Models
 
@@ -288,13 +288,17 @@ Many real systems use several, plus PostgreSQL's own `jsonb` columns for documen
 
 ---
 
-## Lab 13: MongoDB
+## HW9: MongoDB
 
-1. Load `students` with embedded schedules (export script provided)
-2. Write `find` queries for three of Lab 5's questions
-3. Aggregation: enrollment per course per term; average GPA per major
-4. Add a schema validator, then show a write it rejects
-5. Create an index, and show `COLLSCAN` becoming `IXSCAN` in `explain()`
+The `university` database (students with embedded schedules, courses with embedded sections) is already loaded in the `mongo` container.
+
+1. Three `find` queries: a missing field, filters with a sort, `$elemMatch`
+2. Aggregation: enrollment per course per term; average GPA per major
+3. A `$lookup` from courses to students
+4. A `$jsonSchema` validator that rejects bad students
+5. An index that turns `COLLSCAN` into `IXSCAN`
+
+Assigned this week, due next week. Answers go in `hw9.json` and are autograded: `homework/hw9/README.md`.
 
 ---
 
@@ -319,6 +323,7 @@ Many real systems use several, plus PostgreSQL's own `jsonb` columns for documen
 
 ## Before next class
 
+- **HW8** due this week; **HW9** due next week
 - Prepare your 10-minute project demo
 - **Project M5** and the final report are due next week
 - Bring questions for the final exam review

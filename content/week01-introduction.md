@@ -1,9 +1,3 @@
----
-theme: ucf-knights.css
-height: "1080"
-width: "1920"
----
-
 <!-- .slide: class="title-slide" -->
 
 ### COP 4710 Database Systems · Week 1
@@ -39,8 +33,7 @@ University of Central Florida, Department of Computer Science
 
 | Component | Weight |
 | --- | --- |
-| Homework (5) | 20% |
-| Labs (6 graded) | 10% |
+| Homework (9) | 30% |
 | Term project (5 milestones + demo) | 30% |
 | Midterm (week 7) | 20% |
 | Final (cumulative) | 20% |
@@ -315,18 +308,18 @@ ORDER BY gpa DESC;
 
 ---
 
-## Lab 1: set up PostgreSQL
+## HW1: set up PostgreSQL
 
 ```bash
-# start the course containers (PostgreSQL + MongoDB)
+# from the course folder: start PostgreSQL and MongoDB
+# (the first start loads the sample database)
 docker compose up -d
 
-# create and load the sample database
-createdb cop4710
-psql -d cop4710 -f university.sql
+# open a SQL prompt
+docker compose exec postgres psql -U student -d cop4710
 
-# explore
-psql -d cop4710
+# check your homework before submitting
+docker compose run --rm grader hw1 homework/hw1/hw1.sql
 ```
 
 Inside `psql`:
@@ -338,7 +331,7 @@ Inside `psql`:
 | `SELECT * FROM course;` | run a query (end with `;`) |
 | `\q` | quit |
 
-Deliverable: screenshots of `\dt` and three queries of your own.
+Due next week: `hw1.sql` (three queries of your own) and a screenshot. Full instructions: `homework/hw1/README.md`.
 
 ---
 
@@ -354,6 +347,6 @@ Deliverable: screenshots of `\dt` and three queries of your own.
 ## Before next class
 
 - Read Watt Ch. 5, 8, 10 (data modeling and ER)
-- Finish Lab 1
+- Finish **HW1** (due next week)
 - Form project teams of 3–4 by the end of week 2
 - Think of a domain your team knows well: you will model it next week

@@ -233,7 +233,7 @@ PostgreSQL uses **multiversion concurrency control**:
 
 ---
 
-## Lab: the lost update, live
+## Demo: the lost update, live
 
 Two `psql` sessions, both at the default read committed:
 
@@ -354,7 +354,7 @@ The log is written **sequentially**, so forcing it at commit is cheap compared w
 
 ---
 
-## HW5: transactions
+## HW8: transactions
 
 - Decide conflict serializability with precedence graphs
 - Apply 2PL and strict 2PL to schedules; find the deadlocks
@@ -375,6 +375,6 @@ The log is written **sequentially**, so forcing it at commit is cheap compared w
 
 ## Before next class
 
-- Read the instructor NoSQL handout and the MongoDB data modeling and aggregation docs
-- Install `mongosh` or start the MongoDB container from Lab 1
-- **HW5** due this week
+- Read the NoSQL handout (`handouts/week13-nosql-models.md`)
+- Check that the MongoDB container from HW1 is running
+- **HW7** due this week; **HW8** assigned, due next week

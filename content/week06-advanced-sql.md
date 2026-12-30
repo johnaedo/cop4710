@@ -11,7 +11,7 @@ University of Central Florida, Department of Computer Science
 
 - UC Berkeley CS 186 Course Notes, Note 2: SQL Part II
 - Watt and Eng, *Database Design – 2nd Edition* (BCcampus, CC BY 4.0), Appendix C SQL Lab with Solution
-- Instructor notes: triggers and window functions; PostgreSQL documentation, Ch. 3 Advanced Features
+- Course handout: *Triggers and Window Functions* (`handouts/week06-triggers-window-functions.md`)
 
 ---
 
@@ -388,7 +388,7 @@ Others: `ROW_NUMBER`, `DENSE_RANK`, `LAG`, `LEAD`, `SUM(…) OVER (ORDER BY …)
 
 ## Top-N per group
 
-Lab 5, question 5: the top student in each major.
+HW3, question 5: the top student in each major.
 
 ```sql
 WITH ranked AS (
@@ -411,17 +411,18 @@ Window results can't be filtered in `WHERE`, hence the CTE.
 
 ---
 
-## HW2: complex queries
+## HW4: advanced SQL
 
-Ten queries on the university database, including:
+Assigned this week, due next week. Autograded by comparing result sets.
+
+**Part 1:** correlated and `EXISTS` subqueries, a division query, a view, a capacity trigger, and a grade-audit trigger
+
+**Part 2:** ten complex queries, including
 
 - a correlated subquery and its join rewrite
 - a query that is wrong with `NOT IN` and right with `NOT EXISTS`
-- a division query
 - a recursive CTE
 - a top-N-per-group query with a window function
-
-Autograded by comparing result sets.
 
 ---
 
@@ -437,5 +438,5 @@ Autograded by comparing result sets.
 ## Before next class
 
 - Read Watt Ch. 11–12 and the CS 186 DB Design note, section 3
-- **HW2** due this week
+- **HW3** due this week; **HW4** due next week
 - **Project M2** (normalized schema) and the **midterm** are next week

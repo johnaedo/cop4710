@@ -11,7 +11,7 @@ University of Central Florida, Department of Computer Science
 
 - Watt and Eng, *Database Design – 2nd Edition* (BCcampus, CC BY 4.0): Ch. 1–12, 15–16
 - UC Berkeley CS 186 Course Notes: Notes 1–12 and 14
-- Instructor handouts: RAID, hash indexes, NoSQL
+- Course handouts: triggers and window functions, 3NF synthesis, RAID, hash indexes, NoSQL
 
 ---
 

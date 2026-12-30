@@ -21,7 +21,7 @@ University of Central Florida, Department of Computer Science
 3. Cost estimation: statistics and selectivity
 4. System R dynamic programming
 5. Reading PostgreSQL plans
-6. Physical design and tuning: Lab 11
+6. Physical design and tuning: HW7 Part 2
 
 ---
 
@@ -316,7 +316,7 @@ Fixes:
 
 ---
 
-## Lab 11: read and fix bad plans
+## HW7 Part 2: read and fix bad plans
 
 For each of four slow queries on the large tables:
 
@@ -350,4 +350,4 @@ For each of four slow queries on the large tables:
 ## Before next class
 
 - Read CS 186 Notes 11 and 12 (Transactions and Concurrency) and Note 14 (Recovery)
-- **Project M4** due this week
+- **Project M4** due this week; **HW7** due next week
